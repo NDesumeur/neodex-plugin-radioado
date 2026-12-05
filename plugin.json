@@ -1,0 +1,50 @@
+{
+  "id": "neodex.radioado",
+  "name": "Radio Ado",
+  "version": "1.0.0",
+  "author": "NDesumeur",
+  "description": "Une vraie radio qui ne passe que des chansons d'Ado, prises sur sa chaîne YouTube officielle : ses titres, ses reprises (歌ってみた) et les nouveautés dès leur sortie. On ne choisit pas : tout le monde entend la même chanson au même moment, comme à la radio. Ce qui passe ensuite avec l'heure, tes favoris et l'heure de leur prochain passage, avec la pochette de chaque chanson et un spectre qui suit la musique. Le son continue si tu changes d'onglet, s'allume depuis son widget sur l'accueil, et Radio Ado est aussi une station de l'appli Radio.",
+  "icon": "icon.png",
+  "entry": "index.js",
+  "view": "radioado",
+  "widget": "widget.js",
+  "neobase": ">=4.5.0",
+  "sdk": "2.1.0",
+  "type": "app",
+  "category": "Musique",
+  "compatibility": [
+    "windows",
+    "linux"
+  ],
+  "mobile": false,
+  "system": false,
+  "dependencies": {
+    "neodex.music": ">=1.3.0"
+  },
+  "exposes": {
+    "storage": "read"
+  },
+  "syncMode": "fusion",
+  "syncInfo": "Favoris, volume et nombre de chansons écoutées. La liste des chansons n'est redemandée au serveur qu'une fois par semaine ; la chanson qui passe est calculée à partir de l'heure, sans rien demander.",
+  "commands": [
+    { "id": "play", "title": "Radio Ado : allumer ou éteindre", "background": true },
+    { "id": "on", "title": "Radio Ado : allumer", "background": true },
+    { "id": "off", "title": "Radio Ado : éteindre", "background": true }
+  ],
+  "permissions": [
+    "storage",
+    "music",
+    "widget",
+    "network:neodex-serveur.neodex.workers.dev",
+    "network:i.ytimg.com"
+  ],
+  "succes": [
+    { "id": "premiere", "nom": "Première écoute", "texte": "Écouter une chanson à la radio" },
+    { "id": "dix", "nom": "Fan débutant", "texte": "Écouter 10 chansons" },
+    { "id": "cent", "nom": "Fan de toujours", "texte": "Écouter 100 chansons" },
+    { "id": "reprises", "nom": "歌ってみた", "texte": "Écouter 20 reprises" },
+    { "id": "favoris", "nom": "Coup de cœur", "texte": "Avoir 10 chansons en favoris" },
+    { "id": "nuit", "nom": "Chanteuse de minuit", "texte": "Écouter une chanson entre minuit et 4 h" },
+    { "id": "tout", "nom": "Discographie", "texte": "Écouter 100 chansons différentes" }
+  ]
+}
