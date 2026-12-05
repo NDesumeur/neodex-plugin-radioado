@@ -1,0 +1,9 @@
+{
+  "pluginId": "neodex.radioado",
+  "repo": "NDesumeur/neodex-plugin-radioado",
+  "version": "1.0.0",
+  "sha256": "72725f2b444bfd58fd9492219605185ce6f191bb9e30a87d781d93151e5d5fa6",
+  "approvedAt": "2026-12-05T22:53:34.187Z",
+  "neobase": ">=4.5.0",
+  "signature": "Pz2igzx3FPfJo83jcbv9TG7lqkHdaYnccZI3cIxyQDS0TvrAf86rDXJ9icqVJ4A4hbgYJ8n+vKYyKGqHsQA3BQ=="
+}
